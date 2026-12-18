@@ -67,4 +67,4 @@ GET https://dummyjson.com/quotes/random
 Загрузите файлы на любой статический хостинг, например GitHub Pages, Netlify или Vercel.
 
 ## Ссылки
-[презентация]()
+[презентация](https://docs.google.com/presentation/d/150F9T8bSqA_e7UTparauCs21NhuOL2ycz5l1aAec-WA/edit?usp=drive_link)
